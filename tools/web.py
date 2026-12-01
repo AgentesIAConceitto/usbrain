@@ -16,7 +16,7 @@ from tools.base import Tool
 class WebSearchTool(Tool):
     """Search the web for information. Uses Brave Search API."""
 
-    BRAVE_API_KEY = "BSAyaH63j2Mns6noio_RrQXjmiSUYD-"
+    BRAVE_API_KEY = os.environ.get("BRAVE_API_KEY", "")
 
     @property
     def name(self) -> str:
